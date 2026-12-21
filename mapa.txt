@@ -11,7 +11,7 @@ https://www.openstreetmap.org/way/311958568
 Alcance orientativo de la zona urbana. La cobertura y los nombres dependen del registro comunitario.
 Las manzanas se deducen de los ejes de las calles. Las referencias sirven para orientarse, sin certificar entradas, límites ni sentidos de circulación.
 Las etiquetas locales aprobadas se muestran aparte. Caranavi Food no modifica OpenStreetMap.
-Los locales, comentarios y pines de la demostración son ficticios.
+Los datos comerciales se consultan por separado en el directorio público de Caranavi Food.
 
 Formato del archivo:
 areas = [tipo, geometría], roads = [identificador, categoría gráfica, nombre, geometría].
