@@ -1,8 +1,8 @@
 // El caché se limita a la interfaz estática. No guardar peticiones de datos, mapas o medios.
 const scope=new URL(self.registration.scope).pathname
 const namePrefix='caranavi-static-'+(scope==='/'?'':scope+'-')
-const version=namePrefix+'7ee8c8be3f33'
-const shell=['/','/manifest.webmanifest','/icon.svg','/logo.svg','/icon-192.png','/icon-512.png','/maskable.png',"/assets/index-BMWpipyT.css","/assets/index-BlP0x-kI.js","/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2","/assets/oswald-latin-700-normal-vy6hmKSr.woff2","/assets/rolldown-runtime-CbXtAM7H.js"].map(path=>scope+path.slice(1))
+const version=namePrefix+'d6fa92c8a8ed'
+const shell=['/','/manifest.webmanifest','/icon.svg','/logo.svg','/icon-192.png','/icon-512.png','/maskable.png',"/assets/index-Hg4UcRfQ.js","/assets/index-fqrcvUSk.css","/assets/nunito-sans-latin-wght-normal-BWQ3gi2K.woff2","/assets/oswald-latin-700-normal-vy6hmKSr.woff2","/assets/rolldown-runtime-CbXtAM7H.js"].map(path=>scope+path.slice(1))
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(version).then(c=>c.addAll(shell)).then(()=>self.skipWaiting()))
 })
