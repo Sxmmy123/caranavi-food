@@ -1,0 +1,1 @@
+import{n as e}from"./rolldown-runtime-hePW80VL.js";import{t}from"./caranavi-CaXgcXiV.js";var n=e({bounds:()=>r,landmarks:()=>i,plaza:()=>a}),r=t.bounds,i=t.places.map(([e,n,r,i],a)=>({id:t.placeIds[a],kind:e,name:n,lat:r,lng:i})),a=i.find(e=>e.kind===`square`);export{i as n,a as r,n as t};

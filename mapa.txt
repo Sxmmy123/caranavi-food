@@ -1,0 +1,20 @@
+Plano de Caranavi Food · datos cartográficos
+© OpenStreetMap contributors, bajo la licencia Open Database License 1.0 (ODbL).
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+El extracto adaptado para la aplicación se distribuye bajo ODbL 1.0 en /caranavi-food/caranavi.json.
+Fuente consultada el 20 de diciembre de 2026, con datos al 20 de diciembre de 2026, 01:12 UTC, mediante Overpass API.
+https://overpass-api.de/
+https://www.openstreetmap.org/way/311958568
+
+Alcance orientativo de la zona urbana. La cobertura y los nombres dependen del registro comunitario.
+Las manzanas se deducen de los ejes de las calles. Las referencias sirven para orientarse, sin certificar entradas, límites ni sentidos de circulación.
+Las etiquetas locales aprobadas se muestran aparte. Caranavi Food no modifica OpenStreetMap.
+Los locales, comentarios y pines de la demostración son ficticios.
+
+Formato del archivo:
+areas = [tipo, geometría], roads = [identificador, categoría gráfica, nombre, geometría].
+rivers = [nombre, geometría], places = [categoría, nombre, latitud, longitud].
+Coordenadas WGS84. Cada geometría contiene pares de incrementos de longitud y latitud en millonésimas de grado a partir de [-67566000,-15834000].
+placeIds contiene los identificadores de places en el mismo orden. El prefijo w indica una vía de OpenStreetMap y n un nodo.

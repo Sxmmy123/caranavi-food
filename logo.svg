@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 638 128" width="638" height="128"><title>Caranavi Food</title>
+  <path fill="#152520" d="M16 73Q12 11 49 7c13-2 24 1 31 6L69 46C50 57 58 69 59 73Z"/>
+  <path fill="#fff9e9" d="M64 24C36 13 23 53 41 72H67C51 58 68 49 74 43Z"/>
+  <path fill="#ffbd17" d="M64 8Q123 6 124 59Q117 47 64 49Q69 30 64 8"/>
+  <path fill="#f68611" d="M66 38Q92 34 118 48L120 56Q107 48 64 49Z"/>
+  <path fill="#152520" d="M115 26Q129 43 122 66Q117 54 105 48Q108 32 115 26"/>
+  <circle fill="#0a8455" cx="49" cy="36" r="11"/>
+  <circle fill="#152520" cx="49" cy="36" r="7"/>
+  <circle fill="#fff" cx="51" cy="33" r="2.7"/>
+  <path fill="#0a8455" d="M6 43Q31 43 38 72H21Q8 66 6 43"/>
+  <path fill="#db1029" fill-rule="evenodd" d="M9 68H92C126 68 113 106 83 105Q65 127 37 115Q10 105 9 68ZM91 77L88 95Q111 86 99 78Z"/>
+  <g transform="rotate(38 51 91)">
+    <ellipse cx="51" cy="91" rx="11.5" ry="17" fill="#fff9e9"/>
+    <path fill="#db1029" d="M54 73C42 89 65 93 47 109C56 94 37 90 54 73"/>
+  </g>
+<g transform="translate(140 34)" fill-rule="evenodd"><path fill="#1d201f" transform="translate(0 0)" d="M37 22H24V16Q24 10 19 10Q13 10 13 16V44Q13 50 19 50Q24 50 24 44V37H37V44Q37 61 19 61Q0 61 0 43V17Q0-1 19-1Q37-1 37 16Z"/>
+<path fill="#1d201f" transform="translate(40 0)" d="M0 60 11 0H29L40 60H26L25 48H15L13 60ZM16 38H24L20 11Z"/>
+<path fill="#1d201f" transform="translate(84 0)" d="M0 60V0H18Q37 0 37 17Q37 28 29 32L39 60H25L17 36H13V60ZM13 10V26H17Q24 26 24 18Q24 10 17 10Z"/>
+<path fill="#1d201f" transform="translate(125 0)" d="M0 60 11 0H29L40 60H26L25 48H15L13 60ZM16 38H24L20 11Z"/>
+<path fill="#1d201f" transform="translate(169 0)" d="M0 60V0H10L26 31V0H37V60H27L11 27V60Z"/>
+<path fill="#1d201f" transform="translate(210 0)" d="M0 60 11 0H29L40 60H26L25 48H15L13 60ZM16 38H24L20 11Z"/>
+<path fill="#1d201f" transform="translate(249 0)" d="M0 0H14L20 43L26 0H40L29 60H11Z"/>
+<path fill="#1d201f" transform="translate(291 0)" d="M2-6Q4-9 6-6L7 11H10L11-6Q13-9 15-6L16 11H19L20-6Q22-9 24-6L26 13Q26 20 18 24L20 58Q20 61 13 61Q6 61 6 58L8 24Q0 20 0 13Z"/>
+<path fill="#db1029" transform="translate(338 0)" d="M0 60V0H31V11H14V24H29V35H14V60Z"/>
+<path fill="#db1029" transform="translate(373 0)" d="M0 17Q0-1 19-1Q38-1 38 17V43Q38 61 19 61Q0 61 0 43ZM14 16V44Q14 50 19 50Q24 50 24 44V16Q24 10 19 10Q14 10 14 16Z"/>
+<path fill="#db1029" transform="translate(416 0)" d="M0 17Q0-1 19-1Q38-1 38 17V43Q38 61 19 61Q0 61 0 43ZM14 16V44Q14 50 19 50Q24 50 24 44V16Q24 10 19 10Q14 10 14 16Z"/>
+<path fill="#db1029" transform="translate(459 0)" d="M0 60V0H18Q38 0 38 18V42Q38 60 18 60ZM14 11V49H17Q24 49 24 42V18Q24 11 17 11Z"/></g></svg>
